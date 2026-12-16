@@ -1,0 +1,9 @@
+[package]
+name = "wire-xray"
+version = "0.1.0"
+edition = "2021"
+description = "Transparent stdio proxy that shows every JSON-RPC message between an MCP host and server"
+license = "MIT"
+
+[dependencies]
+serde_json = "1"

@@ -1,0 +1,4 @@
+proxy/target/
+__pycache__/
+.venv/
+*.log
